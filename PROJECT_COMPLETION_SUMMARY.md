@@ -7,6 +7,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 ## ✅ Completed Features
 
 ### 1. **Dashboard & Navigation**
+
 - ✅ Welcome section with user role display
 - ✅ Impact statistics (2,847 projects, 156 countries, 1.2M+ lives, 6.5T CO₂ saved)
 - ✅ All 17 UN Sustainable Development Goals displayed with icons and colors
@@ -16,6 +17,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ Navigation links to all features
 
 ### 2. **Articles Page** (`/articles`)
+
 - ✅ 6 UN-curated articles about sustainability
 - ✅ Search functionality with real-time filtering
 - ✅ Category-based filtering
@@ -25,6 +27,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ White search box with icon
 
 ### 3. **Events Page** (`/events`)
+
 - ✅ 6 events from NGOs and companies
 - ✅ Calendar-style date display (Day/Number/Month)
 - ✅ Search and category filters
@@ -34,6 +37,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ White search box styling
 
 ### 4. **Online Courses** (`/courses`)
+
 - ✅ 3 complete courses with multiple lessons
 - ✅ YouTube video integration (4 videos configured)
   - Course 1: What are the SDGs? (hsomzuNWD8E)
@@ -45,6 +49,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ Responsive layout
 
 ### 5. **Project Matching** (`/projects`)
+
 - ✅ 6 waste management projects with real-world details
 - ✅ Swipe-style interface (like/dislike buttons)
 - ✅ Image carousel with navigation arrows
@@ -56,6 +61,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ Button icons (external link, heart, X icons)
 
 ### 6. **Create Project** (`/create-project`)
+
 - ✅ Comprehensive form for NGOs and Companies
 - ✅ Project title input with validation
 - ✅ Description textarea (1000 character limit)
@@ -71,6 +77,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ Responsive form layout
 
 ### 7. **Organization Dashboard** (`/org-dashboard`)
+
 - ✅ Role-specific navigation for NGOs and companies
 - ✅ Organization info section
 - ✅ Member management
@@ -79,6 +86,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ Quick action buttons
 
 ### 8. **Collaborative Workspace** (`/workspaces/:id`)
+
 - ✅ Team collaboration interface
 - ✅ Whiteboard integration
 - ✅ Real-time collaboration features
@@ -86,6 +94,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ Document sharing
 
 ### 9. **Authentication System**
+
 - ✅ Login page with email/password
 - ✅ Signup page with role selection (user, NGO, company)
 - ✅ Document verification system
@@ -94,6 +103,7 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 - ✅ Persistent authentication
 
 ### 10. **UI/UX Features**
+
 - ✅ Chatbot component with message bubble icon
 - ✅ Navigation bar with role-specific links
 - ✅ Main layout wrapper with footer
@@ -105,17 +115,17 @@ The Impact Platform Prototype is **fully developed, tested, and ready for deploy
 
 ## 📊 Project Statistics
 
-| Metric | Value |
-|--------|-------|
-| Total Modules | 79 |
-| TypeScript Files | 10 pages + 4 components |
-| CSS Module Files | 14 stylesheets |
-| Build Size (JS) | 331.43 kB (100.89 kB gzipped) |
-| CSS Size | 72.16 kB (12.91 kB gzipped) |
-| Total Routes | 13 routes |
-| Local Images | 11 project images |
-| YouTube Videos | 4 integrated videos |
-| UN SDGs | All 17 displayed |
+| Metric           | Value                         |
+| ---------------- | ----------------------------- |
+| Total Modules    | 79                            |
+| TypeScript Files | 10 pages + 4 components       |
+| CSS Module Files | 14 stylesheets                |
+| Build Size (JS)  | 331.43 kB (100.89 kB gzipped) |
+| CSS Size         | 72.16 kB (12.91 kB gzipped)   |
+| Total Routes     | 13 routes                     |
+| Local Images     | 11 project images             |
+| YouTube Videos   | 4 integrated videos           |
+| UN SDGs          | All 17 displayed              |
 
 ## 🗂️ Directory Structure
 
@@ -204,6 +214,7 @@ NGO/Company Routes:
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js v18+
 - npm or yarn
 
@@ -227,27 +238,32 @@ npm run build
 ## 📝 Recent Updates
 
 ### Phase 1: Page Separation
+
 - Moved articles and events to dedicated pages
 - Updated dashboard navigation
 - Created responsive layouts for new pages
 
 ### Phase 2: Styling Enhancements
+
 - Added white search boxes to articles and events
 - Implemented consistent icon usage
 - Improved form styling
 
 ### Phase 3: Video Integration
+
 - Added YouTube video integration to courses
 - Configured 4 lessons with video IDs
 - Implemented iframe video player
 
 ### Phase 4: Project Enhancement
+
 - Created 6 comprehensive waste management projects
 - Integrated 11 local project images
 - Added like/dislike buttons to project cards
 - Implemented image carousel
 
 ### Phase 5: Project Creation
+
 - Built complete CreateProject form
 - Added image upload with preview
 - Implemented tag management system
@@ -255,12 +271,14 @@ npm run build
 - Dark input styling with white text
 
 ### Phase 6: Dashboard Enhancement
+
 - Expanded SDG data to all 17 goals
 - Moved impact stats to top of dashboard
 - Improved layout and organization
 - Enhanced visual hierarchy
 
 ### Phase 7: GitHub Preparation
+
 - Updated README with comprehensive documentation
 - Created GITHUB_PUSH_GUIDE.md
 - Initialized git repository
@@ -303,16 +321,19 @@ npm run build
 ## 🎯 Next Steps for Production
 
 1. **Database Integration**
+
    - Connect to backend API (Node.js, Python, or similar)
    - Implement real authentication
    - Store projects, courses, and user data
 
 2. **Deployment**
+
    - Deploy to Vercel, Netlify, or AWS
    - Configure environment variables
    - Set up CI/CD pipeline
 
 3. **Enhancements**
+
    - Add real-time notifications
    - Implement messaging system
    - Add payment processing for funding
